@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WordPress比較表セレクタ デモ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo-body">
+<div class="demo-container">
+
+  <header class="demo-header">
+    <h1 class="demo-title">WordPress比較表セレクタ デモ</h1>
+    <p class="demo-lead">比較記事の表から気になるサービスだけを選び、横に並べて見比べられるようにする仕組みのデモです。既存の表のHTMLに、CSSクラスをひとつ追加するだけで動作します。</p>
+  </header>
+
+  <section class="demo-section">
+    <h2 class="demo-section-title">このデモについて</h2>
+    <p>下の4つの表は、比較記事によくある形の表を想定した架空のデータです。サービス名・料金・数値はすべて架空のもので、実在する製品ではありません。</p>
+    <p>表のHTMLに加えた変更は、CSSクラス「cmp-select」をひとつ追加しただけです。チェック欄や並び替えの見出しは、ページを開いたときにJavaScriptが後から追加しています。</p>
+    <p>このデモにはテーマ固有のCSSを含めていないため、実際のサイトに組み込んだときよりも見た目は簡素になっています。</p>
+  </section>
+
+  <section class="demo-section">
+    <h2 class="demo-section-title">使い方</h2>
+    <ol class="demo-steps">
+      <li>比べたいサービスの行で、左端のチェック欄にチェックを入れます（最大4件まで選べます）</li>
+      <li>2件以上チェックすると画面下にバーが表示されるので、「比較表を見る」を押します</li>
+      <li>商品が横、比較項目が縦に入れ替わった表が、元の表の下に表示されます</li>
+    </ol>
+  </section>
+
+  <section class="demo-table-block">
+    <h3 class="demo-table-title">表1：架空レンタルサーバー比較</h3>
+    <figure class="wp-block-table cmp-select">
+      <table class="has-fixed-layout">
+        <thead>
+          <tr>
+            <th>サービス名</th>
+            <th>月額料金</th>
+            <th>契約期間</th>
+            <th>無料お試し</th>
+            <th>提供元</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ホシノサーバー</td>
+            <td>1,480円</td>
+            <td>1年</td>
+            <td>○</td>
+            <td>ホシノネット</td>
+          </tr>
+          <tr>
+            <td>アオバホスティング</td>
+            <td>980円</td>
+            <td>6ヶ月</td>
+            <td>○</td>
+            <td>アオバ通信</td>
+          </tr>
+          <tr>
+            <td>ツバメクラウド</td>
+            <td>2,200円</td>
+            <td>3ヶ月</td>
+            <td>×</td>
+            <td>ツバメ技研</td>
+          </tr>
+          <tr>
+            <td>コダマサーバー</td>
+            <td>550円</td>
+            <td>2週間</td>
+            <td>○</td>
+            <td>コダマ工房</td>
+          </tr>
+          <tr>
+            <td>ヤマビコホスト</td>
+            <td>1,480円</td>
+            <td>1ヶ月</td>
+            <td>×</td>
+            <td>ヤマビコ社</td>
+          </tr>
+          <tr>
+            <td>ミナモサーバー</td>
+            <td>3,300円</td>
+            <td>1年</td>
+            <td>○</td>
+            <td>ミナモ計画</td>
+          </tr>
+        </tbody>
+      </table>
+    </figure>
+  </section>
+
+  <section class="demo-table-block">
+    <h3 class="demo-table-title">表2：架空動画配信サービス比較</h3>
+    <figure class="wp-block-table cmp-select">
+      <table class="has-fixed-layout">
+        <thead>
+          <tr>
+            <th>サービス名</th>
+            <th>月額料金</th>
+            <th>無料期間</th>
+            <th>作品数</th>
+            <th>ダウンロード</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ルミナTV<br><a href="#" class="demo-btn">申し込む</a></td>
+            <td>990円</td>
+            <td>31日</td>
+            <td>2.5万</td>
+            <td>○</td>
+          </tr>
+          <tr>
+            <td>そよかぜシアター<br><a href="#" class="demo-btn">申し込む</a></td>
+            <td>1,980円</td>
+            <td>14日</td>
+            <td>1.2万</td>
+            <td>○</td>
+          </tr>
+          <tr>
+            <td>ヨゾラプレイ<br><a href="#" class="demo-btn">申し込む</a></td>
+            <td>550円</td>
+            <td>なし</td>
+            <td>8,000</td>
+            <td>×</td>
+          </tr>
+          <tr>
+            <td>ハナミチ動画<br><a href="#" class="demo-btn">申し込む</a></td>
+            <td>2,600円</td>
+            <td>30日</td>
+            <td>3万</td>
+            <td>○</td>
+          </tr>
+          <tr>
+            <td>ツキカゲプラス<br><a href="#" class="demo-btn">申し込む</a></td>
+            <td>790円</td>
+            <td>7日</td>
+            <td>6,500</td>
+            <td>×</td>
+          </tr>
+        </tbody>
+      </table>
+    </figure>
+  </section>
+
+  <section class="demo-table-block">
+    <h3 class="demo-table-title">表3：架空モバイル回線比較</h3>
+    <figure class="wp-block-table cmp-select">
+      <table class="has-fixed-layout">
+        <thead>
+          <tr>
+            <th>サービス</th>
+            <th>月額料金</th>
+            <th>契約期間</th>
+            <th>5G対応</th>
+            <th>提供会社</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="img/mikazuki.svg" alt="ミカヅキ" width="48" height="48"></td>
+            <td>2,970円</td>
+            <td>なし</td>
+            <td>○</td>
+            <td>ミカヅキ通信</td>
+          </tr>
+          <tr>
+            <td><img src="img/amaoto.svg" alt="アマオト" width="48" height="48"></td>
+            <td>990円</td>
+            <td>1年</td>
+            <td>○</td>
+            <td>アマオト回線</td>
+          </tr>
+          <tr>
+            <td><img src="img/kawasemi.svg" alt="カワセミ" width="48" height="48"></td>
+            <td>3,278円</td>
+            <td>なし</td>
+            <td>○</td>
+            <td>カワセミネット</td>
+          </tr>
+          <tr>
+            <td><img src="img/hibari.svg" alt="ヒバリ" width="48" height="48"></td>
+            <td>1,078円</td>
+            <td>2年</td>
+            <td>×</td>
+            <td>ヒバリ通信</td>
+          </tr>
+          <tr>
+            <td><img src="img/yukiguni.svg" alt="ユキグニ" width="48" height="48"></td>
+            <td>2,178円</td>
+            <td>6ヶ月</td>
+            <td>○</td>
+            <td>ユキグニ回線</td>
+          </tr>
+        </tbody>
+      </table>
+    </figure>
+  </section>
+
+  <section class="demo-table-block">
+    <h3 class="demo-table-title">表4：架空クラウドストレージ比較</h3>
+    <figure class="wp-block-table cmp-select">
+      <table class="has-fixed-layout">
+        <thead>
+          <tr>
+            <th>サービス</th>
+            <th>月額料金</th>
+            <th>お試し期間</th>
+            <th>無料プラン</th>
+            <th>運営元</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="#"><img src="img/sorahako.svg" alt="ソラハコ" width="48" height="48"></a></td>
+            <td>264円</td>
+            <td>30日</td>
+            <td>○</td>
+            <td>ソラハコ社</td>
+          </tr>
+          <tr>
+            <td><a href="#"><img src="img/kumonosu.svg" alt="クモノス" width="48" height="48"></a></td>
+            <td>1,320円</td>
+            <td>14日</td>
+            <td>×</td>
+            <td>クモノス技研</td>
+          </tr>
+          <tr>
+            <td><a href="#"><img src="img/fuwari.svg" alt="フワリ" width="48" height="48"></a></td>
+            <td>550円</td>
+            <td>7日</td>
+            <td>○</td>
+            <td>フワリ計画</td>
+          </tr>
+          <tr>
+            <td><a href="#"><img src="img/tanagumo.svg" alt="タナグモ" width="48" height="48"></a></td>
+            <td>2,640円</td>
+            <td>1ヶ月</td>
+            <td>×</td>
+            <td>タナグモ堂</td>
+          </tr>
+          <tr>
+            <td><a href="#"><img src="img/hakoniwa.svg" alt="ハコニワ" width="48" height="48"></a></td>
+            <td>110円</td>
+            <td>なし</td>
+            <td>○</td>
+            <td>ハコニワ社</td>
+          </tr>
+        </tbody>
+      </table>
+    </figure>
+  </section>
+
+  <section class="demo-section">
+    <h2 class="demo-section-title">設計のポイント</h2>
+    <ul class="demo-points">
+      <li>既存の表のHTMLを書き換えないので、記事本文の編集はこれまでどおり行えます</li>
+      <li>データベースを使っていないので、この仕組みを止めれば表は元の状態に戻ります</li>
+      <li>テーマのファイルを直接触らないので、テーマを更新してもこの仕組みは消えません</li>
+      <li>実際に組み込む場合は、対象の表があるページだけでCSSとJavaScriptを読み込む想定です</li>
+    </ul>
+  </section>
+
+  <footer class="demo-footer">
+    <p>本ページの内容はすべてポートフォリオ用の架空データです。</p>
+  </footer>
+
+</div>
+
+<div id="cmp-bar" class="cmp-bar" hidden>
+  <span id="cmp-bar-count" class="cmp-bar-count"></span>
+  <div class="cmp-bar-actions">
+    <button type="button" id="cmp-bar-compare" class="cmp-bar-compare">比較表を見る</button>
+    <button type="button" id="cmp-bar-reset" class="cmp-bar-reset">リセット</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.DS_Store
+.wrangler/
+node_modules/
+*.log
+# 案件管理の文書はリポジトリに入れない（Vaultに置く）
+*.pdf
+# 開発記録はローカル専用（公開リポジトリに含めない）
+開発記録.md

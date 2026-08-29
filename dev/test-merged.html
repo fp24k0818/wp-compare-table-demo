@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>検証: セル結合対策（非公開）</title>
+<link rel="stylesheet" href="../public/style.css">
+</head>
+<body class="demo-body">
+<div class="demo-container">
+
+  <p style="background:#fee2e2;border:1px solid #fca5a5;padding:1em;border-radius:6px;">
+    検証専用・公開しない<br>
+    rowspanで結合されたセルがある表で、並び替えUIが自動的に無効化され（console.warnが出る）、
+    チェックによる選択機能だけが動くことを確認するためのページです。
+  </p>
+
+  <h2>rowspanを含む表（cmp-select）</h2>
+  <figure class="wp-block-table cmp-select">
+    <table class="has-fixed-layout">
+      <thead>
+        <tr>
+          <th>サービス名</th>
+          <th>月額料金</th>
+          <th>契約期間</th>
+          <th>提供元</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>サンプルA</td>
+          <td>900円</td>
+          <td>1年</td>
+          <td rowspan="2">共通グループ</td>
+        </tr>
+        <tr>
+          <td>サンプルB</td>
+          <td>1,200円</td>
+          <td>6ヶ月</td>
+        </tr>
+        <tr>
+          <td>サンプルC</td>
+          <td>700円</td>
+          <td>3ヶ月</td>
+          <td>別グループ</td>
+        </tr>
+      </tbody>
+    </table>
+  </figure>
+
+</div>
+
+<div id="cmp-bar" class="cmp-bar" hidden>
+  <span id="cmp-bar-count" class="cmp-bar-count"></span>
+  <div class="cmp-bar-actions">
+    <button type="button" id="cmp-bar-compare" class="cmp-bar-compare">比較表を見る</button>
+    <button type="button" id="cmp-bar-reset" class="cmp-bar-reset">リセット</button>
+  </div>
+</div>
+
+<script src="../public/app.js"></script>
+</body>
+</html>
