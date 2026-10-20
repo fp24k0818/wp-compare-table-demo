@@ -1,5 +1,5 @@
 /*
- * cmp-select: WordPress比較表セレクタ
+ * cmp-select: 比較表セレクタ
  *
  * 対象: figure.wp-block-table.cmp-select > table.has-fixed-layout（thead+tbody）
  * 対象外の表には一切触れない。
