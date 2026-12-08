@@ -2,7 +2,20 @@
 .wrangler/
 node_modules/
 *.log
-# 案件管理の文書はリポジトリに入れない（Vaultに置く）
+# PDF などの文書ファイルはリポジトリに入れない
 *.pdf
-# 開発記録はローカル専用（公開リポジトリに含めない）
+# 作業メモはローカル専用（リポジトリに含めない）
 開発記録.md
+
+# 秘密情報（今は使っていないが、Workers/API連携を足したときの誤コミット防止）
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.key
+*.pem
+credentials.json
+
+# Claudeのローカル設定
+.claude/settings.local.json

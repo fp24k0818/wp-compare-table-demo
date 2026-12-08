@@ -4,7 +4,6 @@
 
 ## デモURL
 
-<!-- デプロイ後に実URLへ差し替え -->
 https://wp-compare-table-demo.pages.dev
 
 ## 解決したい課題
